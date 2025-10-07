@@ -1,0 +1,115 @@
+{
+  "items": [
+    {
+      "name": "Stylos",
+      "description": "Boîte de 50 stylos bleus",
+      "quantity": 3,
+      "image_url": null,
+      "category_id": "",
+      "id": "68e4ab6f65ec77cbe6d6905c",
+      "created_date": "2025-10-07T05:55:59.583000",
+      "updated_date": "2025-10-07T05:56:32.179000",
+      "created_by_id": "68e4aae3dc9c10bffd552699",
+      "created_by": "sacha.pomesa@gmail.com",
+      "is_sample": false
+    },
+    {
+      "name": "Souris sans fil",
+      "description": "Ergonomique avec batterie rechargeable",
+      "quantity": 8,
+      "image_url": null,
+      "category_id": "",
+      "id": "68e4ab6f65ec77cbe6d6905a",
+      "created_date": "2025-10-07T05:55:59.582000",
+      "updated_date": "2025-10-07T05:55:59.582000",
+      "created_by_id": "68e4aae3dc9c10bffd552699",
+      "created_by": "sacha.pomesa@gmail.com",
+      "is_sample": false
+    },
+    {
+      "name": "Papier A4",
+      "description": "Ramette de 500 feuilles",
+      "quantity": 25,
+      "image_url": null,
+      "category_id": "",
+      "id": "68e4ab6f65ec77cbe6d6905b",
+      "created_date": "2025-10-07T05:55:59.582000",
+      "updated_date": "2025-10-07T05:55:59.582000",
+      "created_by_id": "68e4aae3dc9c10bffd552699",
+      "created_by": "sacha.pomesa@gmail.com",
+      "is_sample": false
+    },
+    {
+      "name": "Ordinateur portable Dell XPS",
+      "description": "Processeur i7, 16GB RAM, 512GB SSD",
+      "quantity": 5,
+      "image_url": null,
+      "category_id": "",
+      "id": "68e4ab6f65ec77cbe6d69058",
+      "created_date": "2025-10-07T05:55:59.581000",
+      "updated_date": "2025-10-07T05:55:59.581000",
+      "created_by_id": "68e4aae3dc9c10bffd552699",
+      "created_by": "sacha.pomesa@gmail.com",
+      "is_sample": false
+    },
+    {
+      "name": "Clavier mécanique",
+      "description": "Switches Cherry MX Blue",
+      "quantity": 12,
+      "image_url": null,
+      "category_id": "",
+      "id": "68e4ab6f65ec77cbe6d69059",
+      "created_date": "2025-10-07T05:55:59.581000",
+      "updated_date": "2025-10-07T05:55:59.581000",
+      "created_by_id": "68e4aae3dc9c10bffd552699",
+      "created_by": "sacha.pomesa@gmail.com",
+      "is_sample": false
+    }
+  ],
+  "categories": [
+    {
+      "name": "Consommables",
+      "color": "green",
+      "icon": null,
+      "id": "68e4ab6f65ec77cbe6d69056",
+      "created_date": "2025-10-07T05:55:59.576000",
+      "updated_date": "2025-10-07T05:55:59.576000",
+      "created_by_id": "68e4aae3dc9c10bffd552699",
+      "created_by": "sacha.pomesa@gmail.com",
+      "is_sample": false
+    },
+    {
+      "name": "Outils",
+      "color": "orange",
+      "icon": null,
+      "id": "68e4ab6f65ec77cbe6d69055",
+      "created_date": "2025-10-07T05:55:59.576000",
+      "updated_date": "2025-10-07T05:55:59.576000",
+      "created_by_id": "68e4aae3dc9c10bffd552699",
+      "created_by": "sacha.pomesa@gmail.com",
+      "is_sample": false
+    },
+    {
+      "name": "Ressources",
+      "color": "blue",
+      "icon": null,
+      "id": "68e4ab6f65ec77cbe6d69054",
+      "created_date": "2025-10-07T05:55:59.576000",
+      "updated_date": "2025-10-07T05:55:59.576000",
+      "created_by_id": "68e4aae3dc9c10bffd552699",
+      "created_by": "sacha.pomesa@gmail.com",
+      "is_sample": false
+    },
+    {
+      "name": "Équipements",
+      "color": "purple",
+      "icon": null,
+      "id": "68e4ab6f65ec77cbe6d69057",
+      "created_date": "2025-10-07T05:55:59.576000",
+      "updated_date": "2025-10-07T05:55:59.576000",
+      "created_by_id": "68e4aae3dc9c10bffd552699",
+      "created_by": "sacha.pomesa@gmail.com",
+      "is_sample": false
+    }
+  ]
+}
